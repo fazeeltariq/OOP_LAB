@@ -1,0 +1,4 @@
+The total lines are: 21
+The total words are: 225
+The total characters are: 1437
+The total punctuations are: 35
